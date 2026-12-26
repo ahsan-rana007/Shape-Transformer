@@ -1,0 +1,126 @@
+{
+  "0": {
+    "resId": "0",
+    "resName": "Road0_00_zhixian0"
+  },
+  "1": {
+    "resId": "1",
+    "resName": "Road0_01_zhixian1"
+  },
+  "2": {
+    "resId": "2",
+    "resName": "Road0_02_zhixian2"
+  },
+  "3": {
+    "resId": "3",
+    "resName": "Road0_03_zhixian3"
+  },
+  "4": {
+    "resId": "4",
+    "resName": "Road1_02_shangpo"
+  },
+  "5": {
+    "resId": "5",
+    "resName": "Road2_03_louti"
+  },
+  "6": {
+    "resId": "6",
+    "resName": "Road3_04_shuichi"
+  },
+  "7": {
+    "resId": "7",
+    "resName": "Road4_05_xuanya"
+  },
+  "8": {
+    "resId": "8",
+    "resName": "Road4_06_xuanyaxiapo"
+  },
+  "9": {
+    "resId": "9",
+    "resName": "Road0_04_xialou"
+  },
+  "10": {
+    "resId": "10",
+    "resName": "Road4_07_huoche"
+  },
+  "11": {
+    "resId": "11",
+    "resName": "Road4_08_jizhuangxiang"
+  },
+  "12": {
+    "resId": "12",
+    "resName": "Road5_01_panyanxiapo"
+  },
+  "13": {
+    "resId": "13",
+    "resName": "Road5_02_panyan"
+  },
+  "14": {
+    "resId": "14",
+    "resName": "Road6_01_dumuqiao"
+  },
+  "15": {
+    "resId": "15",
+    "resName": "Road6_02_diaoqiao"
+  },
+  "16": {
+    "resId": "16",
+    "resName": "Road7_01_xianjing"
+  },
+  "17": {
+    "resId": "17",
+    "resName": "Road0_05_gaojia"
+  },
+  "18": {
+    "resId": "18",
+    "resName": "Road2_05_dianti"
+  },
+  "19": {
+    "resId": "19",
+    "resName": "Road0_06_xuedi"
+  },
+  "20": {
+    "resId": "20",
+    "resName": "Road0_07_Desert"
+  },
+  "21": {
+    "resId": "21",
+    "resName": "Road3_05_Pool"
+  },
+  "22": {
+    "resId": "22",
+    "resName": "Road0_xiepo"
+  },
+  "23": {
+    "resId": "23",
+    "resName": "Road0_08_TrainRoad"
+  },
+  "24": {
+    "resId": "24",
+    "resName": "Road0_Beach"
+  },
+  "25": {
+    "resId": "25",
+    "resName": "R_Hillside"
+  },
+  "26": {
+    "resId": "26",
+    "resName": "Ocean"
+  },
+  "27": {
+    "resId": "27",
+    "resName": "Asphalt_Road"
+  },
+  "28": {
+    "resId": "28",
+    "resName": "Scene_ski"
+  },
+  "29": {
+    "resId": "29",
+    "resName": "Skateboard"
+  },
+  "30": {
+    "resId": "30",
+    "resName": "Road0_10_balloon"
+  }
+}

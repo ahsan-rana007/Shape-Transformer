@@ -1,0 +1,18 @@
+{
+  "0": {
+    "resId": "0",
+    "resName": "Arock"
+  },
+  "1": {
+    "resId": "1",
+    "resName": "Awoodbox"
+  },
+  "2": {
+    "resId": "2",
+    "resName": "ABrickWall"
+  },
+  "3": {
+    "resId": "3",
+    "resName": "GlassWall"
+  }
+}

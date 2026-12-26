@@ -1,0 +1,248 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!90 &9000000
+Avatar:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: BatmobileAvatar
+  m_AvatarSize: 1164
+  m_Avatar:
+    serializedVersion: 3
+    m_AvatarSkeleton:
+      data:
+        m_Node:
+        - m_ParentId: -1
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 2
+          m_AxesId: -1
+        - m_ParentId: 2
+          m_AxesId: -1
+        - m_ParentId: 2
+          m_AxesId: -1
+        - m_ParentId: 5
+          m_AxesId: -1
+        m_ID:
+        - 0
+        - 548645351
+        - 415546332
+        - 1873984194
+        - 4139510648
+        - 4057345889
+        - 1381466498
+        m_AxesArray: []
+    m_AvatarSkeletonPose:
+      data:
+        m_X:
+        - t: {x: 0, y: 0, z: 0}
+          q: {x: 0, y: 0, z: 0, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: -0.00028223704, z: -0.00083673815}
+          q: {x: -0.7071068, y: -8.659561E-17, z: 0, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: 9.7164666E-08, y: -0.5495848, z: 0.1121774}
+          q: {x: 1.1028011E-15, y: -6.123234E-17, z: -6.123234E-17, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -1.1037987E-07, y: 0.505071, z: 0.13729092}
+          q: {x: 8.5787174E-16, y: -6.123234E-17, z: -6.123234E-17, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: 1.0167002E-10, y: -0.00083673827, z: 0.00028223693}
+          q: {x: -6.123234E-17, y: -6.123234E-17, z: -6.123234E-17, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -9.8017686E-08, y: 4.6755137E-08, z: 0.47984216}
+          q: {x: 7.5896713E-07, y: 4.37116E-08, z: 2.8212995E-07, w: 1}
+          s: {x: 1, y: 1, z: 0.957747}
+    m_DefaultPose:
+      data:
+        m_X:
+        - t: {x: 0, y: 0, z: 0}
+          q: {x: 0, y: 0, z: 0, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: 0, z: 0}
+          q: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -0, y: -0.00028223704, z: -0.00083673815}
+          q: {x: -0.7071068, y: -8.659561E-17, z: 0, w: 0.7071068}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: 9.7164666E-08, y: -0.5495848, z: 0.1121774}
+          q: {x: 1.1028011E-15, y: -6.123234E-17, z: -6.123234E-17, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -1.1037987E-07, y: 0.505071, z: 0.13729092}
+          q: {x: 8.5787174E-16, y: -6.123234E-17, z: -6.123234E-17, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: 1.0167002E-10, y: -0.00083673827, z: 0.00028223693}
+          q: {x: -6.123234E-17, y: -6.123234E-17, z: -6.123234E-17, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        - t: {x: -9.8017686E-08, y: 4.6755137E-08, z: 0.47984216}
+          q: {x: 7.5896713E-07, y: 4.37116E-08, z: 2.8212995E-07, w: 1}
+          s: {x: 1, y: 1, z: 0.957747}
+    m_SkeletonNameIDArray:
+    - 0
+    - 548645351
+    - 415546332
+    - 531201989
+    - 2258644607
+    - 2177755750
+    - 4054261481
+    m_Human:
+      data:
+        serializedVersion: 2
+        m_RootX:
+          t: {x: 0, y: 0, z: 0}
+          q: {x: 0, y: 0, z: 0, w: 1}
+          s: {x: 1, y: 1, z: 1}
+        m_Skeleton:
+          data:
+            m_Node: []
+            m_ID: []
+            m_AxesArray: []
+        m_SkeletonPose:
+          data:
+            m_X: []
+        m_LeftHand:
+          data:
+            m_HandBoneIndex:
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+        m_RightHand:
+          data:
+            m_HandBoneIndex:
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+            - -1
+        m_HumanBoneIndex:
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        - -1
+        m_HumanBoneMass:
+        - 0.14545456
+        - 0.12121213
+        - 0.12121213
+        - 0.048484854
+        - 0.048484854
+        - 0.009696971
+        - 0.009696971
+        - 0.030303033
+        - 0.14545456
+        - 0.14545456
+        - 0.012121214
+        - 0.048484854
+        - 0.006060607
+        - 0.006060607
+        - 0.024242427
+        - 0.024242427
+        - 0.01818182
+        - 0.01818182
+        - 0.006060607
+        - 0.006060607
+        - 0.0024242427
+        - 0.0024242427
+        - 0
+        - 0
+        - 0
+        m_Scale: 1
+        m_ArmTwist: 0.5
+        m_ForeArmTwist: 0.5
+        m_UpperLegTwist: 0.5
+        m_LegTwist: 0.5
+        m_ArmStretch: 0.05
+        m_LegStretch: 0.05
+        m_FeetSpacing: 0
+        m_HasLeftHand: 0
+        m_HasRightHand: 0
+        m_HasTDoF: 0
+    m_HumanSkeletonIndexArray: []
+    m_HumanSkeletonReverseIndexArray: []
+    m_RootMotionBoneIndex: -1
+    m_RootMotionBoneX:
+      t: {x: 0, y: 0, z: 0}
+      q: {x: 0, y: 0, z: 0, w: 1}
+      s: {x: 1, y: 1, z: 1}
+    m_RootMotionSkeleton:
+      data:
+        m_Node: []
+        m_ID: []
+        m_AxesArray: []
+    m_RootMotionSkeletonPose:
+      data:
+        m_X: []
+    m_RootMotionSkeletonIndexArray: []
+  m_TOS:
+  - 548645351: Batmobile01
+  - 4057345889: Dummy005/Dummy006
+  - 1873984194: Dummy005/Dummy001
+  - 0:
+  - 4139510648: Dummy005/Dummy002
+  - 415546332: Dummy005
+  - 1381466498: Dummy005/Dummy006/Dummy003
+  m_HumanDescription:
+    serializedVersion: 3
+    m_Human: []
+    m_Skeleton: []
+    m_ArmTwist: 0.5
+    m_ForeArmTwist: 0.5
+    m_UpperLegTwist: 0.5
+    m_LegTwist: 0.5
+    m_ArmStretch: 0.05
+    m_LegStretch: 0.05
+    m_FeetSpacing: 0
+    m_GlobalScale: 1
+    m_RootMotionBoneName:
+    m_HasTranslationDoF: 0
+    m_HasExtraRoot: 0
+    m_SkeletonHasParents: 1

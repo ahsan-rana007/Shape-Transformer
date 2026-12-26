@@ -1,0 +1,1002 @@
+{
+  "1": {
+    "buildId": 1,
+    "consumeMoney": 900,
+    "rewardToolPoint": 103
+  },
+  "2": {
+    "buildId": 2,
+    "consumeMoney": 1050,
+    "rewardToolPoint": 101
+  },
+  "3": {
+    "buildId": 3,
+    "consumeMoney": 1100,
+    "rewardToolPoint": 105
+  },
+  "4": {
+    "buildId": 4,
+    "consumeMoney": 1390,
+    "rewardToolPoint": 104
+  },
+  "5": {
+    "buildId": 5,
+    "consumeMoney": 1460,
+    "rewardToolPoint": 104
+  },
+  "6": {
+    "buildId": 6,
+    "consumeMoney": 1570,
+    "rewardToolPoint": 100
+  },
+  "7": {
+    "buildId": 7,
+    "consumeMoney": 1670,
+    "rewardToolPoint": 104
+  },
+  "8": {
+    "buildId": 8,
+    "consumeMoney": 1750,
+    "rewardToolPoint": 109
+  },
+  "9": {
+    "buildId": 9,
+    "consumeMoney": 1840,
+    "rewardToolPoint": 115
+  },
+  "10": {
+    "buildId": 10,
+    "consumeMoney": 1830,
+    "rewardToolPoint": 114
+  },
+  "11": {
+    "buildId": 11,
+    "consumeMoney": 2090,
+    "rewardToolPoint": 130
+  },
+  "12": {
+    "buildId": 12,
+    "consumeMoney": 2050,
+    "rewardToolPoint": 128
+  },
+  "13": {
+    "buildId": 13,
+    "consumeMoney": 2040,
+    "rewardToolPoint": 127
+  },
+  "14": {
+    "buildId": 14,
+    "consumeMoney": 2070,
+    "rewardToolPoint": 129
+  },
+  "15": {
+    "buildId": 15,
+    "consumeMoney": 2090,
+    "rewardToolPoint": 130
+  },
+  "16": {
+    "buildId": 16,
+    "consumeMoney": 2030,
+    "rewardToolPoint": 126
+  },
+  "17": {
+    "buildId": 17,
+    "consumeMoney": 2030,
+    "rewardToolPoint": 126
+  },
+  "18": {
+    "buildId": 18,
+    "consumeMoney": 1930,
+    "rewardToolPoint": 120
+  },
+  "19": {
+    "buildId": 19,
+    "consumeMoney": 1960,
+    "rewardToolPoint": 122
+  },
+  "20": {
+    "buildId": 20,
+    "consumeMoney": 2100,
+    "rewardToolPoint": 131
+  },
+  "21": {
+    "buildId": 21,
+    "consumeMoney": 2050,
+    "rewardToolPoint": 128
+  },
+  "22": {
+    "buildId": 22,
+    "consumeMoney": 2090,
+    "rewardToolPoint": 130
+  },
+  "23": {
+    "buildId": 23,
+    "consumeMoney": 1990,
+    "rewardToolPoint": 124
+  },
+  "24": {
+    "buildId": 24,
+    "consumeMoney": 2030,
+    "rewardToolPoint": 124
+  },
+  "25": {
+    "buildId": 25,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "26": {
+    "buildId": 26,
+    "consumeMoney": 2010,
+    "rewardToolPoint": 125
+  },
+  "27": {
+    "buildId": 27,
+    "consumeMoney": 2000,
+    "rewardToolPoint": 125
+  },
+  "28": {
+    "buildId": 28,
+    "consumeMoney": 2000,
+    "rewardToolPoint": 125
+  },
+  "29": {
+    "buildId": 29,
+    "consumeMoney": 1970,
+    "rewardToolPoint": 123
+  },
+  "30": {
+    "buildId": 30,
+    "consumeMoney": 2080,
+    "rewardToolPoint": 130
+  },
+  "31": {
+    "buildId": 31,
+    "consumeMoney": 1980,
+    "rewardToolPoint": 123
+  },
+  "32": {
+    "buildId": 32,
+    "consumeMoney": 1970,
+    "rewardToolPoint": 123
+  },
+  "33": {
+    "buildId": 33,
+    "consumeMoney": 2050,
+    "rewardToolPoint": 128
+  },
+  "34": {
+    "buildId": 34,
+    "consumeMoney": 1950,
+    "rewardToolPoint": 121
+  },
+  "35": {
+    "buildId": 35,
+    "consumeMoney": 2100,
+    "rewardToolPoint": 131
+  },
+  "36": {
+    "buildId": 36,
+    "consumeMoney": 1950,
+    "rewardToolPoint": 121
+  },
+  "37": {
+    "buildId": 37,
+    "consumeMoney": 1940,
+    "rewardToolPoint": 121
+  },
+  "38": {
+    "buildId": 38,
+    "consumeMoney": 1910,
+    "rewardToolPoint": 119
+  },
+  "39": {
+    "buildId": 39,
+    "consumeMoney": 1920,
+    "rewardToolPoint": 120
+  },
+  "40": {
+    "buildId": 40,
+    "consumeMoney": 1920,
+    "rewardToolPoint": 120
+  },
+  "41": {
+    "buildId": 41,
+    "consumeMoney": 2000,
+    "rewardToolPoint": 125
+  },
+  "42": {
+    "buildId": 42,
+    "consumeMoney": 1930,
+    "rewardToolPoint": 120
+  },
+  "43": {
+    "buildId": 43,
+    "consumeMoney": 2020,
+    "rewardToolPoint": 126
+  },
+  "44": {
+    "buildId": 44,
+    "consumeMoney": 1940,
+    "rewardToolPoint": 121
+  },
+  "45": {
+    "buildId": 45,
+    "consumeMoney": 1920,
+    "rewardToolPoint": 120
+  },
+  "46": {
+    "buildId": 46,
+    "consumeMoney": 1920,
+    "rewardToolPoint": 120
+  },
+  "47": {
+    "buildId": 47,
+    "consumeMoney": 1990,
+    "rewardToolPoint": 124
+  },
+  "48": {
+    "buildId": 48,
+    "consumeMoney": 2020,
+    "rewardToolPoint": 126
+  },
+  "49": {
+    "buildId": 49,
+    "consumeMoney": 1980,
+    "rewardToolPoint": 123
+  },
+  "50": {
+    "buildId": 50,
+    "consumeMoney": 1970,
+    "rewardToolPoint": 123
+  },
+  "51": {
+    "buildId": 51,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "52": {
+    "buildId": 52,
+    "consumeMoney": 2040,
+    "rewardToolPoint": 127
+  },
+  "53": {
+    "buildId": 53,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "54": {
+    "buildId": 54,
+    "consumeMoney": 1930,
+    "rewardToolPoint": 120
+  },
+  "55": {
+    "buildId": 55,
+    "consumeMoney": 1950,
+    "rewardToolPoint": 121
+  },
+  "56": {
+    "buildId": 56,
+    "consumeMoney": 2080,
+    "rewardToolPoint": 130
+  },
+  "57": {
+    "buildId": 57,
+    "consumeMoney": 2010,
+    "rewardToolPoint": 125
+  },
+  "58": {
+    "buildId": 58,
+    "consumeMoney": 1920,
+    "rewardToolPoint": 120
+  },
+  "59": {
+    "buildId": 59,
+    "consumeMoney": 2050,
+    "rewardToolPoint": 128
+  },
+  "60": {
+    "buildId": 60,
+    "consumeMoney": 2050,
+    "rewardToolPoint": 128
+  },
+  "61": {
+    "buildId": 61,
+    "consumeMoney": 2020,
+    "rewardToolPoint": 126
+  },
+  "62": {
+    "buildId": 62,
+    "consumeMoney": 1980,
+    "rewardToolPoint": 123
+  },
+  "63": {
+    "buildId": 63,
+    "consumeMoney": 2040,
+    "rewardToolPoint": 127
+  },
+  "64": {
+    "buildId": 64,
+    "consumeMoney": 1970,
+    "rewardToolPoint": 123
+  },
+  "65": {
+    "buildId": 65,
+    "consumeMoney": 2100,
+    "rewardToolPoint": 131
+  },
+  "66": {
+    "buildId": 66,
+    "consumeMoney": 2090,
+    "rewardToolPoint": 130
+  },
+  "67": {
+    "buildId": 67,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "68": {
+    "buildId": 68,
+    "consumeMoney": 2070,
+    "rewardToolPoint": 129
+  },
+  "69": {
+    "buildId": 69,
+    "consumeMoney": 2040,
+    "rewardToolPoint": 127
+  },
+  "70": {
+    "buildId": 70,
+    "consumeMoney": 2080,
+    "rewardToolPoint": 130
+  },
+  "71": {
+    "buildId": 71,
+    "consumeMoney": 2030,
+    "rewardToolPoint": 126
+  },
+  "72": {
+    "buildId": 72,
+    "consumeMoney": 2070,
+    "rewardToolPoint": 129
+  },
+  "73": {
+    "buildId": 73,
+    "consumeMoney": 1940,
+    "rewardToolPoint": 121
+  },
+  "74": {
+    "buildId": 74,
+    "consumeMoney": 2020,
+    "rewardToolPoint": 126
+  },
+  "75": {
+    "buildId": 75,
+    "consumeMoney": 1930,
+    "rewardToolPoint": 120
+  },
+  "76": {
+    "buildId": 76,
+    "consumeMoney": 1960,
+    "rewardToolPoint": 122
+  },
+  "77": {
+    "buildId": 77,
+    "consumeMoney": 2050,
+    "rewardToolPoint": 128
+  },
+  "78": {
+    "buildId": 78,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "79": {
+    "buildId": 79,
+    "consumeMoney": 2020,
+    "rewardToolPoint": 126
+  },
+  "80": {
+    "buildId": 80,
+    "consumeMoney": 1940,
+    "rewardToolPoint": 121
+  },
+  "81": {
+    "buildId": 81,
+    "consumeMoney": 2090,
+    "rewardToolPoint": 130
+  },
+  "82": {
+    "buildId": 82,
+    "consumeMoney": 2080,
+    "rewardToolPoint": 130
+  },
+  "83": {
+    "buildId": 83,
+    "consumeMoney": 2010,
+    "rewardToolPoint": 125
+  },
+  "84": {
+    "buildId": 84,
+    "consumeMoney": 1960,
+    "rewardToolPoint": 122
+  },
+  "85": {
+    "buildId": 85,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "86": {
+    "buildId": 86,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "87": {
+    "buildId": 87,
+    "consumeMoney": 1990,
+    "rewardToolPoint": 124
+  },
+  "88": {
+    "buildId": 88,
+    "consumeMoney": 2040,
+    "rewardToolPoint": 127
+  },
+  "89": {
+    "buildId": 89,
+    "consumeMoney": 1930,
+    "rewardToolPoint": 120
+  },
+  "90": {
+    "buildId": 90,
+    "consumeMoney": 1920,
+    "rewardToolPoint": 120
+  },
+  "91": {
+    "buildId": 91,
+    "consumeMoney": 1960,
+    "rewardToolPoint": 122
+  },
+  "92": {
+    "buildId": 92,
+    "consumeMoney": 1940,
+    "rewardToolPoint": 121
+  },
+  "93": {
+    "buildId": 93,
+    "consumeMoney": 2050,
+    "rewardToolPoint": 128
+  },
+  "94": {
+    "buildId": 94,
+    "consumeMoney": 2070,
+    "rewardToolPoint": 129
+  },
+  "95": {
+    "buildId": 95,
+    "consumeMoney": 2100,
+    "rewardToolPoint": 131
+  },
+  "96": {
+    "buildId": 96,
+    "consumeMoney": 1940,
+    "rewardToolPoint": 121
+  },
+  "97": {
+    "buildId": 97,
+    "consumeMoney": 2050,
+    "rewardToolPoint": 128
+  },
+  "98": {
+    "buildId": 98,
+    "consumeMoney": 1930,
+    "rewardToolPoint": 120
+  },
+  "99": {
+    "buildId": 99,
+    "consumeMoney": 2050,
+    "rewardToolPoint": 128
+  },
+  "100": {
+    "buildId": 100,
+    "consumeMoney": 2090,
+    "rewardToolPoint": 130
+  },
+  "101": {
+    "buildId": 101,
+    "consumeMoney": 1910,
+    "rewardToolPoint": 119
+  },
+  "102": {
+    "buildId": 102,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "103": {
+    "buildId": 103,
+    "consumeMoney": 2060,
+    "rewardToolPoint": 128
+  },
+  "104": {
+    "buildId": 104,
+    "consumeMoney": 2000,
+    "rewardToolPoint": 125
+  },
+  "105": {
+    "buildId": 105,
+    "consumeMoney": 1990,
+    "rewardToolPoint": 124
+  },
+  "106": {
+    "buildId": 106,
+    "consumeMoney": 2080,
+    "rewardToolPoint": 130
+  },
+  "107": {
+    "buildId": 107,
+    "consumeMoney": 1970,
+    "rewardToolPoint": 123
+  },
+  "108": {
+    "buildId": 108,
+    "consumeMoney": 2070,
+    "rewardToolPoint": 129
+  },
+  "109": {
+    "buildId": 109,
+    "consumeMoney": 1980,
+    "rewardToolPoint": 123
+  },
+  "110": {
+    "buildId": 110,
+    "consumeMoney": 2000,
+    "rewardToolPoint": 125
+  },
+  "111": {
+    "buildId": 111,
+    "consumeMoney": 2010,
+    "rewardToolPoint": 125
+  },
+  "112": {
+    "buildId": 112,
+    "consumeMoney": 1960,
+    "rewardToolPoint": 122
+  },
+  "113": {
+    "buildId": 113,
+    "consumeMoney": 2080,
+    "rewardToolPoint": 130
+  },
+  "114": {
+    "buildId": 114,
+    "consumeMoney": 1980,
+    "rewardToolPoint": 123
+  },
+  "115": {
+    "buildId": 115,
+    "consumeMoney": 1970,
+    "rewardToolPoint": 123
+  },
+  "116": {
+    "buildId": 116,
+    "consumeMoney": 2060,
+    "rewardToolPoint": 128
+  },
+  "117": {
+    "buildId": 117,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "118": {
+    "buildId": 118,
+    "consumeMoney": 1940,
+    "rewardToolPoint": 121
+  },
+  "119": {
+    "buildId": 119,
+    "consumeMoney": 1970,
+    "rewardToolPoint": 123
+  },
+  "120": {
+    "buildId": 120,
+    "consumeMoney": 1960,
+    "rewardToolPoint": 122
+  },
+  "121": {
+    "buildId": 121,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "122": {
+    "buildId": 122,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "123": {
+    "buildId": 123,
+    "consumeMoney": 1980,
+    "rewardToolPoint": 123
+  },
+  "124": {
+    "buildId": 124,
+    "consumeMoney": 2070,
+    "rewardToolPoint": 129
+  },
+  "125": {
+    "buildId": 125,
+    "consumeMoney": 2020,
+    "rewardToolPoint": 126
+  },
+  "126": {
+    "buildId": 126,
+    "consumeMoney": 1970,
+    "rewardToolPoint": 123
+  },
+  "127": {
+    "buildId": 127,
+    "consumeMoney": 1950,
+    "rewardToolPoint": 121
+  },
+  "128": {
+    "buildId": 128,
+    "consumeMoney": 1960,
+    "rewardToolPoint": 122
+  },
+  "129": {
+    "buildId": 129,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "130": {
+    "buildId": 130,
+    "consumeMoney": 1940,
+    "rewardToolPoint": 121
+  },
+  "131": {
+    "buildId": 131,
+    "consumeMoney": 2090,
+    "rewardToolPoint": 130
+  },
+  "132": {
+    "buildId": 132,
+    "consumeMoney": 1980,
+    "rewardToolPoint": 123
+  },
+  "133": {
+    "buildId": 133,
+    "consumeMoney": 1940,
+    "rewardToolPoint": 121
+  },
+  "134": {
+    "buildId": 134,
+    "consumeMoney": 2070,
+    "rewardToolPoint": 129
+  },
+  "135": {
+    "buildId": 135,
+    "consumeMoney": 1920,
+    "rewardToolPoint": 120
+  },
+  "136": {
+    "buildId": 136,
+    "consumeMoney": 2030,
+    "rewardToolPoint": 126
+  },
+  "137": {
+    "buildId": 137,
+    "consumeMoney": 1990,
+    "rewardToolPoint": 124
+  },
+  "138": {
+    "buildId": 138,
+    "consumeMoney": 2080,
+    "rewardToolPoint": 130
+  },
+  "139": {
+    "buildId": 139,
+    "consumeMoney": 1910,
+    "rewardToolPoint": 119
+  },
+  "140": {
+    "buildId": 140,
+    "consumeMoney": 2020,
+    "rewardToolPoint": 126
+  },
+  "141": {
+    "buildId": 141,
+    "consumeMoney": 1980,
+    "rewardToolPoint": 123
+  },
+  "142": {
+    "buildId": 142,
+    "consumeMoney": 1920,
+    "rewardToolPoint": 120
+  },
+  "143": {
+    "buildId": 143,
+    "consumeMoney": 1960,
+    "rewardToolPoint": 122
+  },
+  "144": {
+    "buildId": 144,
+    "consumeMoney": 2080,
+    "rewardToolPoint": 130
+  },
+  "145": {
+    "buildId": 145,
+    "consumeMoney": 2090,
+    "rewardToolPoint": 130
+  },
+  "146": {
+    "buildId": 146,
+    "consumeMoney": 2000,
+    "rewardToolPoint": 125
+  },
+  "147": {
+    "buildId": 147,
+    "consumeMoney": 2030,
+    "rewardToolPoint": 126
+  },
+  "148": {
+    "buildId": 148,
+    "consumeMoney": 2010,
+    "rewardToolPoint": 125
+  },
+  "149": {
+    "buildId": 149,
+    "consumeMoney": 2050,
+    "rewardToolPoint": 128
+  },
+  "150": {
+    "buildId": 150,
+    "consumeMoney": 2050,
+    "rewardToolPoint": 128
+  },
+  "151": {
+    "buildId": 151,
+    "consumeMoney": 2010,
+    "rewardToolPoint": 125
+  },
+  "152": {
+    "buildId": 152,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "153": {
+    "buildId": 153,
+    "consumeMoney": 1940,
+    "rewardToolPoint": 121
+  },
+  "154": {
+    "buildId": 154,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "155": {
+    "buildId": 155,
+    "consumeMoney": 1950,
+    "rewardToolPoint": 121
+  },
+  "156": {
+    "buildId": 156,
+    "consumeMoney": 2090,
+    "rewardToolPoint": 130
+  },
+  "157": {
+    "buildId": 157,
+    "consumeMoney": 2000,
+    "rewardToolPoint": 125
+  },
+  "158": {
+    "buildId": 158,
+    "consumeMoney": 1970,
+    "rewardToolPoint": 123
+  },
+  "159": {
+    "buildId": 159,
+    "consumeMoney": 1920,
+    "rewardToolPoint": 120
+  },
+  "160": {
+    "buildId": 160,
+    "consumeMoney": 2080,
+    "rewardToolPoint": 130
+  },
+  "161": {
+    "buildId": 161,
+    "consumeMoney": 1910,
+    "rewardToolPoint": 119
+  },
+  "162": {
+    "buildId": 162,
+    "consumeMoney": 1930,
+    "rewardToolPoint": 120
+  },
+  "163": {
+    "buildId": 163,
+    "consumeMoney": 2070,
+    "rewardToolPoint": 129
+  },
+  "164": {
+    "buildId": 164,
+    "consumeMoney": 1990,
+    "rewardToolPoint": 124
+  },
+  "165": {
+    "buildId": 165,
+    "consumeMoney": 2030,
+    "rewardToolPoint": 126
+  },
+  "166": {
+    "buildId": 166,
+    "consumeMoney": 1980,
+    "rewardToolPoint": 123
+  },
+  "167": {
+    "buildId": 167,
+    "consumeMoney": 1940,
+    "rewardToolPoint": 121
+  },
+  "168": {
+    "buildId": 168,
+    "consumeMoney": 1990,
+    "rewardToolPoint": 124
+  },
+  "169": {
+    "buildId": 169,
+    "consumeMoney": 2040,
+    "rewardToolPoint": 127
+  },
+  "170": {
+    "buildId": 170,
+    "consumeMoney": 2040,
+    "rewardToolPoint": 127
+  },
+  "171": {
+    "buildId": 171,
+    "consumeMoney": 1970,
+    "rewardToolPoint": 123
+  },
+  "172": {
+    "buildId": 172,
+    "consumeMoney": 2050,
+    "rewardToolPoint": 128
+  },
+  "173": {
+    "buildId": 173,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "174": {
+    "buildId": 174,
+    "consumeMoney": 2050,
+    "rewardToolPoint": 128
+  },
+  "175": {
+    "buildId": 175,
+    "consumeMoney": 2100,
+    "rewardToolPoint": 131
+  },
+  "176": {
+    "buildId": 176,
+    "consumeMoney": 1980,
+    "rewardToolPoint": 123
+  },
+  "177": {
+    "buildId": 177,
+    "consumeMoney": 1970,
+    "rewardToolPoint": 123
+  },
+  "178": {
+    "buildId": 178,
+    "consumeMoney": 1980,
+    "rewardToolPoint": 123
+  },
+  "179": {
+    "buildId": 179,
+    "consumeMoney": 1960,
+    "rewardToolPoint": 122
+  },
+  "180": {
+    "buildId": 180,
+    "consumeMoney": 1990,
+    "rewardToolPoint": 124
+  },
+  "181": {
+    "buildId": 181,
+    "consumeMoney": 2000,
+    "rewardToolPoint": 125
+  },
+  "182": {
+    "buildId": 182,
+    "consumeMoney": 1910,
+    "rewardToolPoint": 119
+  },
+  "183": {
+    "buildId": 183,
+    "consumeMoney": 1940,
+    "rewardToolPoint": 121
+  },
+  "184": {
+    "buildId": 184,
+    "consumeMoney": 2020,
+    "rewardToolPoint": 126
+  },
+  "185": {
+    "buildId": 185,
+    "consumeMoney": 2070,
+    "rewardToolPoint": 129
+  },
+  "186": {
+    "buildId": 186,
+    "consumeMoney": 1980,
+    "rewardToolPoint": 123
+  },
+  "187": {
+    "buildId": 187,
+    "consumeMoney": 1910,
+    "rewardToolPoint": 119
+  },
+  "188": {
+    "buildId": 188,
+    "consumeMoney": 2030,
+    "rewardToolPoint": 126
+  },
+  "189": {
+    "buildId": 189,
+    "consumeMoney": 2040,
+    "rewardToolPoint": 127
+  },
+  "190": {
+    "buildId": 190,
+    "consumeMoney": 1980,
+    "rewardToolPoint": 123
+  },
+  "191": {
+    "buildId": 191,
+    "consumeMoney": 1920,
+    "rewardToolPoint": 120
+  },
+  "192": {
+    "buildId": 192,
+    "consumeMoney": 1970,
+    "rewardToolPoint": 123
+  },
+  "193": {
+    "buildId": 193,
+    "consumeMoney": 2060,
+    "rewardToolPoint": 128
+  },
+  "194": {
+    "buildId": 194,
+    "consumeMoney": 2000,
+    "rewardToolPoint": 125
+  },
+  "195": {
+    "buildId": 195,
+    "consumeMoney": 2050,
+    "rewardToolPoint": 128
+  },
+  "196": {
+    "buildId": 196,
+    "consumeMoney": 1950,
+    "rewardToolPoint": 121
+  },
+  "197": {
+    "buildId": 197,
+    "consumeMoney": 1900,
+    "rewardToolPoint": 118
+  },
+  "198": {
+    "buildId": 198,
+    "consumeMoney": 2010,
+    "rewardToolPoint": 125
+  },
+  "199": {
+    "buildId": 199,
+    "consumeMoney": 1920,
+    "rewardToolPoint": 120
+  },
+  "200": {
+    "buildId": 200,
+    "consumeMoney": 1980,
+    "rewardToolPoint": 123
+  }
+}

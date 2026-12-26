@@ -1,0 +1,582 @@
+[
+  {
+    "playerType": 1,
+    "roadInfo": "1,6,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 1,
+    "roadInfo": "1,6,1,6,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 2,
+    "roadInfo": "0,1,2,3",
+    "randWeight": 1
+  },
+  {
+    "playerType": 2,
+    "roadInfo": "2,1,0",
+    "randWeight": 1
+  },
+  {
+    "playerType": 2,
+    "roadInfo": "3,1,2",
+    "randWeight": 1
+  },
+  {
+    "playerType": 2,
+    "roadInfo": "3,1,0,4",
+    "randWeight": 1
+  },
+  {
+    "playerType": 2,
+    "roadInfo": "2-3,1,0,4,9,1,3",
+    "randWeight": 1
+  },
+  {
+    "playerType": 2,
+    "roadInfo": "3,2-5,0,1,9,2",
+    "randWeight": 1
+  },
+  {
+    "playerType": 2,
+    "roadInfo": "3,1,4,0,3,2",
+    "randWeight": 1
+  },
+  {
+    "playerType": 3,
+    "roadInfo": "1,11",
+    "randWeight": 1
+  },
+  {
+    "playerType": 3,
+    "roadInfo": "1,10",
+    "randWeight": 1
+  },
+  {
+    "playerType": 3,
+    "roadInfo": "10,10,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 3,
+    "roadInfo": "11,11",
+    "randWeight": 1
+  },
+  {
+    "playerType": 3,
+    "roadInfo": "1,17#1,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 3,
+    "roadInfo": "1,17#0,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 3,
+    "roadInfo": "2+8,7,0",
+    "randWeight": 1
+  },
+  {
+    "playerType": 3,
+    "roadInfo": "1+4,7,3,2",
+    "randWeight": 1
+  },
+  {
+    "playerType": 3,
+    "roadInfo": "3+5,7,2,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 3,
+    "roadInfo": "0+6,7,1,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 3,
+    "roadInfo": "3+7,7,2",
+    "randWeight": 1
+  },
+  {
+    "playerType": 3,
+    "roadInfo": "2+6,7,0",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "1,5,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "1+3,13,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "1+4,13,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "1+5,13,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "1+6,13,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "1+4,13,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "1,14,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "1,15,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "1,18,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "3,1,5,2,5,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "0,1,5,1,18,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "0,1,18,0,5,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "2,1,5,2+3,13,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "3,1,5,2+4,13,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 4,
+    "roadInfo": "0,1,5,2+5,13,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 5,
+    "roadInfo": "1,14,2",
+    "randWeight": 1
+  },
+  {
+    "playerType": 5,
+    "roadInfo": "0,15,3,4",
+    "randWeight": 1
+  },
+  {
+    "playerType": 5,
+    "roadInfo": "1,14,1,15,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 5,
+    "roadInfo": "2,14,3,4,14,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 5,
+    "roadInfo": "3,15,0,14,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 5,
+    "roadInfo": "0,15,1,15,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 5,
+    "roadInfo": "1,14,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 5,
+    "roadInfo": "0,15,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 5,
+    "roadInfo": "1,14,2,15,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 5,
+    "roadInfo": "2,14,1,14,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 5,
+    "roadInfo": "1,15,0,14,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 5,
+    "roadInfo": "3,15,1,15,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 6,
+    "roadInfo": "22-6,2,1,0",
+    "randWeight": 1
+  },
+  {
+    "playerType": 6,
+    "roadInfo": "22-7,2,3",
+    "randWeight": 1
+  },
+  {
+    "playerType": 6,
+    "roadInfo": "22-8,2,1,1,2,3",
+    "randWeight": 1
+  },
+  {
+    "playerType": 6,
+    "roadInfo": "22-9,2,6,3,6,3",
+    "randWeight": 1
+  },
+  {
+    "playerType": 6,
+    "roadInfo": "22-10,2,1,0,2,3",
+    "randWeight": 1
+  },
+  {
+    "playerType": 6,
+    "roadInfo": "22-5,2,6,2",
+    "randWeight": 1
+  },
+  {
+    "playerType": 6,
+    "roadInfo": "22-7,2,1,0,2,3",
+    "randWeight": 1
+  },
+  {
+    "playerType": 6,
+    "roadInfo": "22-8,2,1,0,6,3",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "2#0",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "3#1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "17#0",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "17#1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "0#0,0#0,0#0",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "2#1,3#1,0#1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "3#1,2#0",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "2#0,0#1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "3#0,2#0",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "2#1,0#1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "0#0,17#0,0#0",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "2#1,3#1,17#1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "3#1,17#0",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "17#0,0#1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "3#0,17#0",
+    "randWeight": 1
+  },
+  {
+    "playerType": 7,
+    "roadInfo": "2#1,17#1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 8,
+    "roadInfo": "1,19",
+    "randWeight": 1
+  },
+  {
+    "playerType": 8,
+    "roadInfo": "19,19",
+    "randWeight": 1
+  },
+  {
+    "playerType": 8,
+    "roadInfo": "19,19,19",
+    "randWeight": 1
+  },
+  {
+    "playerType": 9,
+    "roadInfo": "1,21,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 9,
+    "roadInfo": "1,21,1,21,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 10,
+    "roadInfo": "1,20,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 10,
+    "roadInfo": "1,20,20,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 11,
+    "roadInfo": "1,14,2",
+    "randWeight": 1
+  },
+  {
+    "playerType": 11,
+    "roadInfo": "0,15,3",
+    "randWeight": 1
+  },
+  {
+    "playerType": 11,
+    "roadInfo": "1,14,1,15,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 11,
+    "roadInfo": "2,14,3,14,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 11,
+    "roadInfo": "3,15,0,14,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 11,
+    "roadInfo": "0,15,1,15,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 11,
+    "roadInfo": "1,14,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 11,
+    "roadInfo": "0,15,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 11,
+    "roadInfo": "1,14,2,15,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 11,
+    "roadInfo": "2,14,1,14,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 11,
+    "roadInfo": "1,15,0,14,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 11,
+    "roadInfo": "3,15,1,15,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 12,
+    "roadInfo": "23",
+    "randWeight": 1
+  },
+  {
+    "playerType": 12,
+    "roadInfo": "23,23",
+    "randWeight": 1
+  },
+  {
+    "playerType": 12,
+    "roadInfo": "23,23,23",
+    "randWeight": 1
+  },
+  {
+    "playerType": 12,
+    "roadInfo": "23,23,23,23",
+    "randWeight": 1
+  },
+  {
+    "playerType": 12,
+    "roadInfo": "0,3,23,23,2",
+    "randWeight": 1
+  },
+  {
+    "playerType": 14,
+    "roadInfo": "1,14,2",
+    "randWeight": 1
+  },
+  {
+    "playerType": 14,
+    "roadInfo": "0,15,3",
+    "randWeight": 1
+  },
+  {
+    "playerType": 14,
+    "roadInfo": "1,14,1,15,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 14,
+    "roadInfo": "2,14,3,14,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 14,
+    "roadInfo": "3,15,0,14,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 14,
+    "roadInfo": "0,15,1,15,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 14,
+    "roadInfo": "1,14,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 14,
+    "roadInfo": "0,15,9,4",
+    "randWeight": 1
+  },
+  {
+    "playerType": 14,
+    "roadInfo": "1,14,2,15,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 14,
+    "roadInfo": "2,14,1,4,14,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 14,
+    "roadInfo": "1,15,0,14,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 14,
+    "roadInfo": "3,15,1,15,9",
+    "randWeight": 1
+  },
+  {
+    "playerType": 15,
+    "roadInfo": "1,24,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 15,
+    "roadInfo": "1,24,1,24,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 16,
+    "roadInfo": "1,25,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 16,
+    "roadInfo": "1,25,0,1,3,25,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 17,
+    "roadInfo": "1,26,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 17,
+    "roadInfo": "1,26,0,1,3,26,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 18,
+    "roadInfo": "1,27,1",
+    "randWeight": 1
+  },
+  {
+    "playerType": 18,
+    "roadInfo": "1,27,27,1",
+    "randWeight": 1
+  }
+]

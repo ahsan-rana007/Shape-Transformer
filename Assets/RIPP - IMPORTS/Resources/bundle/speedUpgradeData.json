@@ -1,0 +1,1192 @@
+[
+  {
+    "playerType": 1,
+    "playerLevel": 1,
+    "needLevel": 4,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 1,
+    "playerLevel": 2,
+    "needLevel": 4,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 1,
+    "playerLevel": 3,
+    "needLevel": 4,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 1,
+    "playerLevel": 4,
+    "needLevel": 4,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 1,
+    "playerLevel": 5,
+    "needLevel": 4,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 1,
+    "playerLevel": 6,
+    "needLevel": 4,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 1,
+    "playerLevel": 7,
+    "needLevel": 4,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 1,
+    "playerLevel": 8,
+    "needLevel": 4,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 1,
+    "playerLevel": 9,
+    "needLevel": 4,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 1,
+    "playerLevel": 10,
+    "needLevel": 4,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 2,
+    "playerLevel": 1,
+    "needLevel": 4,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 2,
+    "playerLevel": 2,
+    "needLevel": 4,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 2,
+    "playerLevel": 3,
+    "needLevel": 4,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 2,
+    "playerLevel": 4,
+    "needLevel": 4,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 2,
+    "playerLevel": 5,
+    "needLevel": 4,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 2,
+    "playerLevel": 6,
+    "needLevel": 4,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 2,
+    "playerLevel": 7,
+    "needLevel": 4,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 2,
+    "playerLevel": 8,
+    "needLevel": 4,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 2,
+    "playerLevel": 9,
+    "needLevel": 4,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 2,
+    "playerLevel": 10,
+    "needLevel": 4,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 3,
+    "playerLevel": 1,
+    "needLevel": 4,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 3,
+    "playerLevel": 2,
+    "needLevel": 4,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 3,
+    "playerLevel": 3,
+    "needLevel": 4,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 3,
+    "playerLevel": 4,
+    "needLevel": 4,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 3,
+    "playerLevel": 5,
+    "needLevel": 4,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 3,
+    "playerLevel": 6,
+    "needLevel": 4,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 3,
+    "playerLevel": 7,
+    "needLevel": 4,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 3,
+    "playerLevel": 8,
+    "needLevel": 4,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 3,
+    "playerLevel": 9,
+    "needLevel": 4,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 3,
+    "playerLevel": 10,
+    "needLevel": 4,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 4,
+    "playerLevel": 1,
+    "needLevel": 4,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 4,
+    "playerLevel": 2,
+    "needLevel": 4,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 4,
+    "playerLevel": 3,
+    "needLevel": 4,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 4,
+    "playerLevel": 4,
+    "needLevel": 4,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 4,
+    "playerLevel": 5,
+    "needLevel": 4,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 4,
+    "playerLevel": 6,
+    "needLevel": 4,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 4,
+    "playerLevel": 7,
+    "needLevel": 4,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 4,
+    "playerLevel": 8,
+    "needLevel": 4,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 4,
+    "playerLevel": 9,
+    "needLevel": 4,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 4,
+    "playerLevel": 10,
+    "needLevel": 4,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 5,
+    "playerLevel": 1,
+    "needLevel": 12,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 5,
+    "playerLevel": 2,
+    "needLevel": 12,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 5,
+    "playerLevel": 3,
+    "needLevel": 12,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 5,
+    "playerLevel": 4,
+    "needLevel": 12,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 5,
+    "playerLevel": 5,
+    "needLevel": 12,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 5,
+    "playerLevel": 6,
+    "needLevel": 12,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 5,
+    "playerLevel": 7,
+    "needLevel": 12,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 5,
+    "playerLevel": 8,
+    "needLevel": 12,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 5,
+    "playerLevel": 9,
+    "needLevel": 12,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 5,
+    "playerLevel": 10,
+    "needLevel": 12,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 6,
+    "playerLevel": 1,
+    "needLevel": 6,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 6,
+    "playerLevel": 2,
+    "needLevel": 6,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 6,
+    "playerLevel": 3,
+    "needLevel": 6,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 6,
+    "playerLevel": 4,
+    "needLevel": 6,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 6,
+    "playerLevel": 5,
+    "needLevel": 6,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 6,
+    "playerLevel": 6,
+    "needLevel": 6,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 6,
+    "playerLevel": 7,
+    "needLevel": 6,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 6,
+    "playerLevel": 8,
+    "needLevel": 6,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 6,
+    "playerLevel": 9,
+    "needLevel": 6,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 6,
+    "playerLevel": 10,
+    "needLevel": 6,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 7,
+    "playerLevel": 1,
+    "needLevel": 9,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 7,
+    "playerLevel": 2,
+    "needLevel": 9,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 7,
+    "playerLevel": 3,
+    "needLevel": 9,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 7,
+    "playerLevel": 4,
+    "needLevel": 9,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 7,
+    "playerLevel": 5,
+    "needLevel": 9,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 7,
+    "playerLevel": 6,
+    "needLevel": 9,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 7,
+    "playerLevel": 7,
+    "needLevel": 9,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 7,
+    "playerLevel": 8,
+    "needLevel": 9,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 7,
+    "playerLevel": 9,
+    "needLevel": 9,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 7,
+    "playerLevel": 10,
+    "needLevel": 9,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 8,
+    "playerLevel": 1,
+    "needLevel": 16,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 8,
+    "playerLevel": 2,
+    "needLevel": 16,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 8,
+    "playerLevel": 3,
+    "needLevel": 16,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 8,
+    "playerLevel": 4,
+    "needLevel": 16,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 8,
+    "playerLevel": 5,
+    "needLevel": 16,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 8,
+    "playerLevel": 6,
+    "needLevel": 16,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 8,
+    "playerLevel": 7,
+    "needLevel": 16,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 8,
+    "playerLevel": 8,
+    "needLevel": 16,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 8,
+    "playerLevel": 9,
+    "needLevel": 16,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 8,
+    "playerLevel": 10,
+    "needLevel": 16,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 9,
+    "playerLevel": 1,
+    "needLevel": 20,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 9,
+    "playerLevel": 2,
+    "needLevel": 20,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 9,
+    "playerLevel": 3,
+    "needLevel": 20,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 9,
+    "playerLevel": 4,
+    "needLevel": 20,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 9,
+    "playerLevel": 5,
+    "needLevel": 20,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 9,
+    "playerLevel": 6,
+    "needLevel": 20,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 9,
+    "playerLevel": 7,
+    "needLevel": 20,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 9,
+    "playerLevel": 8,
+    "needLevel": 20,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 9,
+    "playerLevel": 9,
+    "needLevel": 20,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 9,
+    "playerLevel": 10,
+    "needLevel": 20,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 10,
+    "playerLevel": 1,
+    "needLevel": 25,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 10,
+    "playerLevel": 2,
+    "needLevel": 25,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 10,
+    "playerLevel": 3,
+    "needLevel": 25,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 10,
+    "playerLevel": 4,
+    "needLevel": 25,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 10,
+    "playerLevel": 5,
+    "needLevel": 25,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 10,
+    "playerLevel": 6,
+    "needLevel": 25,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 10,
+    "playerLevel": 7,
+    "needLevel": 25,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 10,
+    "playerLevel": 8,
+    "needLevel": 25,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 10,
+    "playerLevel": 9,
+    "needLevel": 25,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 10,
+    "playerLevel": 10,
+    "needLevel": 25,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 11,
+    "playerLevel": 1,
+    "needLevel": 30,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 11,
+    "playerLevel": 2,
+    "needLevel": 30,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 11,
+    "playerLevel": 3,
+    "needLevel": 30,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 11,
+    "playerLevel": 4,
+    "needLevel": 30,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 11,
+    "playerLevel": 5,
+    "needLevel": 30,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 11,
+    "playerLevel": 6,
+    "needLevel": 30,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 11,
+    "playerLevel": 7,
+    "needLevel": 30,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 11,
+    "playerLevel": 8,
+    "needLevel": 30,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 11,
+    "playerLevel": 9,
+    "needLevel": 30,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 11,
+    "playerLevel": 10,
+    "needLevel": 30,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 12,
+    "playerLevel": 1,
+    "needLevel": 35,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 12,
+    "playerLevel": 2,
+    "needLevel": 35,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 12,
+    "playerLevel": 3,
+    "needLevel": 35,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 12,
+    "playerLevel": 4,
+    "needLevel": 35,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 12,
+    "playerLevel": 5,
+    "needLevel": 35,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 12,
+    "playerLevel": 6,
+    "needLevel": 35,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 12,
+    "playerLevel": 7,
+    "needLevel": 35,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 12,
+    "playerLevel": 8,
+    "needLevel": 35,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 12,
+    "playerLevel": 9,
+    "needLevel": 35,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 12,
+    "playerLevel": 10,
+    "needLevel": 35,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 14,
+    "playerLevel": 1,
+    "needLevel": 40,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 14,
+    "playerLevel": 2,
+    "needLevel": 40,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 14,
+    "playerLevel": 3,
+    "needLevel": 40,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 14,
+    "playerLevel": 4,
+    "needLevel": 40,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 14,
+    "playerLevel": 5,
+    "needLevel": 40,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 14,
+    "playerLevel": 6,
+    "needLevel": 40,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 14,
+    "playerLevel": 7,
+    "needLevel": 40,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 14,
+    "playerLevel": 8,
+    "needLevel": 40,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 14,
+    "playerLevel": 9,
+    "needLevel": 40,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 14,
+    "playerLevel": 10,
+    "needLevel": 40,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 15,
+    "playerLevel": 1,
+    "needLevel": 45,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 15,
+    "playerLevel": 2,
+    "needLevel": 45,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 15,
+    "playerLevel": 3,
+    "needLevel": 45,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 15,
+    "playerLevel": 4,
+    "needLevel": 45,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 15,
+    "playerLevel": 5,
+    "needLevel": 45,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 15,
+    "playerLevel": 6,
+    "needLevel": 45,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 15,
+    "playerLevel": 7,
+    "needLevel": 45,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 15,
+    "playerLevel": 8,
+    "needLevel": 45,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 15,
+    "playerLevel": 9,
+    "needLevel": 45,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 15,
+    "playerLevel": 10,
+    "needLevel": 45,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 16,
+    "playerLevel": 1,
+    "needLevel": 50,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 16,
+    "playerLevel": 2,
+    "needLevel": 50,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 16,
+    "playerLevel": 3,
+    "needLevel": 50,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 16,
+    "playerLevel": 4,
+    "needLevel": 50,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 16,
+    "playerLevel": 5,
+    "needLevel": 50,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 16,
+    "playerLevel": 6,
+    "needLevel": 50,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 16,
+    "playerLevel": 7,
+    "needLevel": 50,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 16,
+    "playerLevel": 8,
+    "needLevel": 50,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 16,
+    "playerLevel": 9,
+    "needLevel": 50,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 16,
+    "playerLevel": 10,
+    "needLevel": 50,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 17,
+    "playerLevel": 1,
+    "needLevel": 55,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 17,
+    "playerLevel": 2,
+    "needLevel": 55,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 17,
+    "playerLevel": 3,
+    "needLevel": 55,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 17,
+    "playerLevel": 4,
+    "needLevel": 55,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 17,
+    "playerLevel": 5,
+    "needLevel": 55,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 17,
+    "playerLevel": 6,
+    "needLevel": 55,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 17,
+    "playerLevel": 7,
+    "needLevel": 55,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 17,
+    "playerLevel": 8,
+    "needLevel": 55,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 17,
+    "playerLevel": 9,
+    "needLevel": 55,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 17,
+    "playerLevel": 10,
+    "needLevel": 55,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  },
+  {
+    "playerType": 18,
+    "playerLevel": 1,
+    "needLevel": 60,
+    "needToolPoint": 100,
+    "incSpeed": 0.1
+  },
+  {
+    "playerType": 18,
+    "playerLevel": 2,
+    "needLevel": 60,
+    "needToolPoint": 140,
+    "incSpeed": 0.2
+  },
+  {
+    "playerType": 18,
+    "playerLevel": 3,
+    "needLevel": 60,
+    "needToolPoint": 180,
+    "incSpeed": 0.3
+  },
+  {
+    "playerType": 18,
+    "playerLevel": 4,
+    "needLevel": 60,
+    "needToolPoint": 220,
+    "incSpeed": 0.31
+  },
+  {
+    "playerType": 18,
+    "playerLevel": 5,
+    "needLevel": 60,
+    "needToolPoint": 230,
+    "incSpeed": 0.32
+  },
+  {
+    "playerType": 18,
+    "playerLevel": 6,
+    "needLevel": 60,
+    "needToolPoint": 240,
+    "incSpeed": 0.33
+  },
+  {
+    "playerType": 18,
+    "playerLevel": 7,
+    "needLevel": 60,
+    "needToolPoint": 250,
+    "incSpeed": 0.34
+  },
+  {
+    "playerType": 18,
+    "playerLevel": 8,
+    "needLevel": 60,
+    "needToolPoint": 260,
+    "incSpeed": 0.35000000000000003
+  },
+  {
+    "playerType": 18,
+    "playerLevel": 9,
+    "needLevel": 60,
+    "needToolPoint": 270,
+    "incSpeed": 0.36000000000000004
+  },
+  {
+    "playerType": 18,
+    "playerLevel": 10,
+    "needLevel": 60,
+    "needToolPoint": 280,
+    "incSpeed": 0.37000000000000005
+  }
+]

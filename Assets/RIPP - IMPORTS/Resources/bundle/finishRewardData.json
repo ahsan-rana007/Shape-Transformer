@@ -1,0 +1,10 @@
+[
+  {
+    "minLevel": 1,
+    "maxLevel": 9999999,
+    "rewardMomey1": 600,
+    "rewardMomey2": 500,
+    "rewardMomey3": 400,
+    "rewardMomey4": 300
+  }
+]

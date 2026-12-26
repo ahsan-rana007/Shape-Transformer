@@ -1,0 +1,145 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Pool2
+  m_Shader: {fileID: 4800000, guid: 61e53729ad706d049b12a441f328fe34, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - TCP2_DISABLE_WRAPPED_LIGHT
+  - TCP2_SPEC_TOON
+  - _ALPHAPREMULTIPLY_ON
+  - _EMISSION
+  - _SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A
+  m_LightmapFlags: 1
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 2800000, guid: c3e3daab21fa4c74cb783f39d7a6427a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: c3e3daab21fa4c74cb783f39d7a6427a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Ramp:
+        m_Texture: {fileID: 2800000, guid: c980359f955b8b44ebba7ef961ff7b72, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BumpScale: 0.5
+    - _Cutoff: 0.5
+    - _DepthAlpha: 0.5
+    - _DepthDistance: 0.01
+    - _DepthMinAlpha: 0.5
+    - _DetailNormalMapScale: 1
+    - _DstBlend: 10
+    - _DstBlendOutline: 0
+    - _DstBlendTCP2: 10
+    - _EmisPulseMin: 0
+    - _EmisPulseSpeed: 2
+    - _FoamSmooth: 0.225
+    - _FoamSpread: 2.97
+    - _FoamStrength: 0.675
+    - _GlossMapScale: 1
+    - _Glossiness: 0.7
+    - _GlossyReflections: 1
+    - _Metallic: 0.418
+    - _Mode: 3
+    - _NormalDepthInfluence: 0.5
+    - _OcclusionStrength: 1
+    - _Offset1: 0
+    - _Offset2: 0
+    - _Outline: 1
+    - _Parallax: 0.02
+    - _RampSmooth: 0.64
+    - _RampSmoothAdd: 0.689
+    - _RampThreshold: 0.61
+    - _ReflRoughness: 0
+    - _ReflStrength: 1
+    - _RimMax: 0
+    - _RimMin: 0.678
+    - _RimStrength: 0.15
+    - _Shininess: 0.1
+    - _SmoothnessTextureChannel: 1
+    - _SpecBlend: 1
+    - _SpecSmooth: 1
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _SrcBlendOutline: 0
+    - _SrcBlendTCP2: 5
+    - _TCP2_DISABLE_WRAPPED_LIGHT: 1
+    - _TCP2_OUTLINE_CONST_SIZE: 0
+    - _TCP2_OUTLINE_TEXTURED: 0
+    - _TCP2_RAMPTEXT: 0
+    - _TCP2_SPEC_TOON: 1
+    - _TCP2_STYLIZED_FRESNEL: 0
+    - _TCP2_ZSMOOTH_ON: 0
+    - _TexLod: 4.66
+    - _UVSec: 0
+    - _UVWaveAmplitude: 0.319
+    - _UVWaveFrequency: 6.13
+    - _UVWaveSpeed: 1
+    - _WaveFrequency: 6.04
+    - _WaveHeight: 0.1
+    - _WaveSpeed: 2
+    - _ZSmooth: 0.92
+    - _ZWrite: 0
+    - __dummy__: 0
+    m_Colors:
+    - _BumpSpeed: {r: 0.2, g: 0.2, b: 0.3, a: 0.3}
+    - _Color: {r: 1, g: 1, b: 1, a: 0.019607844}
+    - _DepthColor: {r: 0.3812745, g: 0.59165186, b: 0.6792453, a: 0.73333335}
+    - _EmissionColor: {r: 0, g: 0.32329467, b: 0.41509432, a: 1}
+    - _FoamColor: {r: 0.8301887, g: 0.8301887, b: 0.8301887, a: 0.6117647}
+    - _FoamSpeed: {r: 2, g: 2, b: 2, a: 2}
+    - _HColor: {r: 1, g: 1, b: 1, a: 0.3254902}
+    - _MaskedColor: {r: 1, g: 0, b: 0, a: 1}
+    - _OutlineColor: {r: 0.2, g: 0.2, b: 0.2, a: 0.6156863}
+    - _RimColor: {r: 0.3207547, g: 0.28898183, b: 0.28898183, a: 0.6039216}
+    - _SColor: {r: 0.4056604, g: 0.31845883, b: 0.19708973, a: 0.69411767}
+    - _SpecColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_BuildTextureStacks: []

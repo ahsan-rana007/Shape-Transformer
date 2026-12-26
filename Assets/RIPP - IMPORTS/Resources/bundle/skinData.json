@@ -1,0 +1,87 @@
+{
+  "1": {
+    "getPriority": "1",
+    "playerType": 3,
+    "skinType": 1
+  },
+  "2": {
+    "getPriority": "2",
+    "playerType": 6,
+    "skinType": 1
+  },
+  "3": {
+    "getPriority": "3",
+    "playerType": 7,
+    "skinType": 1
+  },
+  "4": {
+    "getPriority": "4",
+    "playerType": 5,
+    "skinType": 1
+  },
+  "5": {
+    "getPriority": "5",
+    "playerType": 8,
+    "skinType": 1
+  },
+  "6": {
+    "getPriority": "6",
+    "playerType": 9,
+    "skinType": 1
+  },
+  "7": {
+    "getPriority": "7",
+    "playerType": 10,
+    "skinType": 1
+  },
+  "8": {
+    "getPriority": "8",
+    "playerType": 11,
+    "skinType": 1
+  },
+  "9": {
+    "getPriority": "9",
+    "playerType": 12,
+    "skinType": 1
+  },
+  "10": {
+    "getPriority": "10",
+    "playerType": 14,
+    "skinType": 1
+  },
+  "11": {
+    "getPriority": "11",
+    "playerType": 15,
+    "skinType": 1
+  },
+  "12": {
+    "getPriority": "12",
+    "playerType": 16,
+    "skinType": 1
+  },
+  "13": {
+    "getPriority": "13",
+    "playerType": 17,
+    "skinType": 1
+  },
+  "14": {
+    "getPriority": "14",
+    "playerType": 18,
+    "skinType": 1
+  },
+  "15": {
+    "getPriority": "15",
+    "playerType": 2,
+    "skinType": 1
+  },
+  "16": {
+    "getPriority": "16",
+    "playerType": 1,
+    "skinType": 1
+  },
+  "17": {
+    "getPriority": "17",
+    "playerType": 4,
+    "skinType": 1
+  }
+}

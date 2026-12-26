@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - normal-playerTag
+  - Climb_Wall
+  - Block
+  - Stairs
+  - Wall
+  - Slope
+  - normal-carTag
+  - normal-boatTag
+  - normal-planeTag
+  - Continue
+  - confetti
+  - wood
+  - driller
+  - normal-bikeTag
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Steps
+  - Water
+  - UI
+  - FlyPlane
+  - SnowLayer
+  - WoodLayer
+  - Player
+  - Obstacles
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

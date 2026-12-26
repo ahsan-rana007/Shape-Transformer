@@ -1,0 +1,320 @@
+{
+  "1": {
+    "randId": 1,
+    "randCnt": 10,
+    "playerInfo": "11,3,1",
+    "randWeight": "1,1,1"
+  },
+  "2": {
+    "randId": 2,
+    "randCnt": 10,
+    "playerInfo": "4,2,17",
+    "randWeight": "1,1,1"
+  },
+  "3": {
+    "randId": 3,
+    "randCnt": 10,
+    "playerInfo": "2,1,6",
+    "randWeight": "1,1,1"
+  },
+  "4": {
+    "randId": 4,
+    "randCnt": 10,
+    "playerInfo": "2,3,5",
+    "randWeight": "1,1,1"
+  },
+  "5": {
+    "randId": 5,
+    "randCnt": 10,
+    "playerInfo": "1,5,16",
+    "randWeight": "1,1,1"
+  },
+  "6": {
+    "randId": 6,
+    "randCnt": 10,
+    "playerInfo": "2,6,3",
+    "randWeight": "1,1,1"
+  },
+  "7": {
+    "randId": 7,
+    "randCnt": 10,
+    "playerInfo": "4,2,6",
+    "randWeight": "1,1,1"
+  },
+  "8": {
+    "randId": 8,
+    "randCnt": 10,
+    "playerInfo": "2,7,3",
+    "randWeight": "1,1,1"
+  },
+  "9": {
+    "randId": 9,
+    "randCnt": 10,
+    "playerInfo": "7,2,16",
+    "randWeight": "1,1,1"
+  },
+  "10": {
+    "randId": 10,
+    "randCnt": 10,
+    "playerInfo": "14,3,8",
+    "randWeight": "1,1,1"
+  },
+  "11": {
+    "randId": 11,
+    "randCnt": 10,
+    "playerInfo": "8,4,17",
+    "randWeight": "1,1,1"
+  },
+  "12": {
+    "randId": 12,
+    "randCnt": 10,
+    "playerInfo": "14,7,4",
+    "randWeight": "1,1,1"
+  },
+  "13": {
+    "randId": 13,
+    "randCnt": 10,
+    "playerInfo": "9,11,3",
+    "randWeight": "1,1,1"
+  },
+  "14": {
+    "randId": 14,
+    "randCnt": 10,
+    "playerInfo": "2,6,7",
+    "randWeight": "1,1,1"
+  },
+  "15": {
+    "randId": 15,
+    "randCnt": 10,
+    "playerInfo": "10,2,3",
+    "randWeight": "1,1,1"
+  },
+  "16": {
+    "randId": 16,
+    "randCnt": 10,
+    "playerInfo": "17,5,10",
+    "randWeight": "1,1,1"
+  },
+  "17": {
+    "randId": 17,
+    "randCnt": 10,
+    "playerInfo": "1,11,4",
+    "randWeight": "1,1,1"
+  },
+  "18": {
+    "randId": 18,
+    "randCnt": 10,
+    "playerInfo": "12,4,1",
+    "randWeight": "1,1,1"
+  },
+  "19": {
+    "randId": 19,
+    "randCnt": 10,
+    "playerInfo": "12,11,3",
+    "randWeight": "1,1,1"
+  },
+  "20": {
+    "randId": 20,
+    "randCnt": 10,
+    "playerInfo": "5,10,3",
+    "randWeight": "1,1,1"
+  },
+  "21": {
+    "randId": 21,
+    "randCnt": 10,
+    "playerInfo": "11,6,1",
+    "randWeight": "1,1,1"
+  },
+  "22": {
+    "randId": 22,
+    "randCnt": 10,
+    "playerInfo": "8,5,6",
+    "randWeight": "1,1,1"
+  },
+  "23": {
+    "randId": 23,
+    "randCnt": 10,
+    "playerInfo": "7,10,2",
+    "randWeight": "1,1,1"
+  },
+  "24": {
+    "randId": 24,
+    "randCnt": 10,
+    "playerInfo": "9,4,6",
+    "randWeight": "1,1,1"
+  },
+  "25": {
+    "randId": 25,
+    "randCnt": 10,
+    "playerInfo": "2,3,14",
+    "randWeight": "1,1,1"
+  },
+  "26": {
+    "randId": 26,
+    "randCnt": 10,
+    "playerInfo": "5,6,9",
+    "randWeight": "1,1,1"
+  },
+  "27": {
+    "randId": 27,
+    "randCnt": 10,
+    "playerInfo": "5,8,7",
+    "randWeight": "1,1,1"
+  },
+  "28": {
+    "randId": 28,
+    "randCnt": 10,
+    "playerInfo": "6,8,7",
+    "randWeight": "1,1,1"
+  },
+  "29": {
+    "randId": 29,
+    "randCnt": 10,
+    "playerInfo": "2,15,16",
+    "randWeight": "1,1,1"
+  },
+  "30": {
+    "randId": 30,
+    "randCnt": 10,
+    "playerInfo": "1,11,10",
+    "randWeight": "1,1,1"
+  },
+  "31": {
+    "randId": 31,
+    "randCnt": 10,
+    "playerInfo": "2,7,14",
+    "randWeight": "1,1,1"
+  },
+  "32": {
+    "randId": 32,
+    "randCnt": 10,
+    "playerInfo": "14,15,6",
+    "randWeight": "1,1,1"
+  },
+  "33": {
+    "randId": 33,
+    "randCnt": 10,
+    "playerInfo": "15,4,5",
+    "randWeight": "1,1,1"
+  },
+  "34": {
+    "randId": 34,
+    "randCnt": 10,
+    "playerInfo": "14,10,3",
+    "randWeight": "1,1,1"
+  },
+  "35": {
+    "randId": 35,
+    "randCnt": 10,
+    "playerInfo": "8,4,15",
+    "randWeight": "1,1,1"
+  },
+  "36": {
+    "randId": 36,
+    "randCnt": 10,
+    "playerInfo": "8,14,6",
+    "randWeight": "1,1,1"
+  },
+  "37": {
+    "randId": 37,
+    "randCnt": 10,
+    "playerInfo": "16,9,4",
+    "randWeight": "1,1,1"
+  },
+  "38": {
+    "randId": 38,
+    "randCnt": 10,
+    "playerInfo": "17,8,4",
+    "randWeight": "1,1,1"
+  },
+  "39": {
+    "randId": 39,
+    "randCnt": 10,
+    "playerInfo": "9,5,12",
+    "randWeight": "1,1,1"
+  },
+  "40": {
+    "randId": 40,
+    "randCnt": 10,
+    "playerInfo": "14,6,9",
+    "randWeight": "1,1,1"
+  },
+  "41": {
+    "randId": 41,
+    "randCnt": 10,
+    "playerInfo": "15,11,4",
+    "randWeight": "1,1,1"
+  },
+  "42": {
+    "randId": 42,
+    "randCnt": 10,
+    "playerInfo": "12,11,10",
+    "randWeight": "1,1,1"
+  },
+  "43": {
+    "randId": 43,
+    "randCnt": 10,
+    "playerInfo": "16,17,14",
+    "randWeight": "1,1,1"
+  },
+  "44": {
+    "randId": 44,
+    "randCnt": 10,
+    "playerInfo": "15,12,11",
+    "randWeight": "1,1,1"
+  },
+  "45": {
+    "randId": 45,
+    "randCnt": 10,
+    "playerInfo": "10,9,5",
+    "randWeight": "1,1,1"
+  },
+  "46": {
+    "randId": 46,
+    "randCnt": 10,
+    "playerInfo": "17,6,14",
+    "randWeight": "1,1,1"
+  },
+  "47": {
+    "randId": 47,
+    "randCnt": 10,
+    "playerInfo": "11,16,15",
+    "randWeight": "1,1,1"
+  },
+  "48": {
+    "randId": 48,
+    "randCnt": 10,
+    "playerInfo": "1,5,18",
+    "randWeight": "1,1,1"
+  },
+  "49": {
+    "randId": 49,
+    "randCnt": 10,
+    "playerInfo": "6,2,18",
+    "randWeight": "1,1,1"
+  },
+  "50": {
+    "randId": 50,
+    "randCnt": 10,
+    "playerInfo": "2,15,18",
+    "randWeight": "1,1,1"
+  },
+  "51": {
+    "randId": 51,
+    "randCnt": 10,
+    "playerInfo": "18,9,4",
+    "randWeight": "1,1,1"
+  },
+  "52": {
+    "randId": 52,
+    "randCnt": 10,
+    "playerInfo": "18,17,14",
+    "randWeight": "1,1,1"
+  },
+  "53": {
+    "randId": 53,
+    "randCnt": 10,
+    "playerInfo": "11,18,15",
+    "randWeight": "1,1,1"
+  }
+}

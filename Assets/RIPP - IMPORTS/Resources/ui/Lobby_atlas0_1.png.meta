@@ -1,0 +1,1246 @@
+fileFormatVersion: 2
+guid: e55045e13407dc648a3bbd158f92b841
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 4
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.50197136, y: 0.49205676}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 0
+  flipbookColumns: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_0
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1334
+        width: 532
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c9a9abe963e4c747b1ee57e7b41c6c0
+      internalID: 985577520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_1
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 1820
+        width: 380
+        height: 228
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 074fa41e9bb22694c8bb16323e1dee3c
+      internalID: 1438514758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_10
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1192
+        width: 526
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 754f1175b792a304d98f9020aaaf54ba
+      internalID: 1960909123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_11
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1003
+        width: 336
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7025c6edf1cd0f84e885fdcf958ce4b5
+      internalID: 332851307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_13
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 1482
+        width: 584
+        height: 566
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 821635ab665ca3a438c6fb2d3ed965ac
+      internalID: 2062532978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_15
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 628
+        width: 325
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d38f8df3834532749b7490cb2a2a7ec2
+      internalID: -294018650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_19
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 968
+        width: 372
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac448ff4fd2a9df4bb0512159f276e8b
+      internalID: 2027628579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_2
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 1604
+        width: 345
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 482a2d7520a1b8743bef4b1d771c536f
+      internalID: 967979998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_27
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 832
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9817de91967e4154da3f5638fff59b2e
+      internalID: -127212878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 619
+        width: 324
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b81a8a5319e0c0d4fbfdd02d3efa45fd
+      internalID: 665539718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_29
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 580
+        width: 316
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d6e98e0493340444a7d9b2202f40058
+      internalID: 1204611905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_3
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1527
+        width: 381
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bc30fcf0d3e20445abcba663705036b
+      internalID: -386591857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_30
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 567
+        width: 315
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 945fc78355562cb4a980bd6d451d5f2d
+      internalID: 2047584614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_32
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 582
+        width: 270
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64c84779d4f89674584bc444366b0698
+      internalID: -294469351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_36
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 424
+        width: 271
+        height: 220
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdc24b179eb85e1438cc34032ddfcf0f
+      internalID: -665562613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_44
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 376
+        width: 285
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ed5b90e79077fe459f83c73b1cbc7e7
+      internalID: 1048101784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_47
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 456
+        width: 264
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 341417e6401a52d4cb410cfe4181f16b
+      internalID: -1428432149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_51
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 364
+        width: 260
+        height: 196
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7380e575b31b9fd4cbad47cf52adf3c2
+      internalID: -1373776967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_54
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 182
+        width: 261
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 134593bd5f48d8145a23fa7aa7aa1247
+      internalID: 575502483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_55
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 208
+        width: 260
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2b70552a2cd42446a60cb548162f9ae
+      internalID: 1001032559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_6
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1510
+        width: 345
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8912a01831242a54f920987ff2fa8223
+      internalID: 1822161631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 68
+        width: 295
+        height: 296
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f22dfdcf09dedd54cb30d48926cebee9
+      internalID: -2115267059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_61
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 304
+        width: 272
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5cf0df1caf92a943965dac326023123
+      internalID: 151551699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_62
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 124
+        width: 278
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a131dc9c3973644f8a4f37a05cb93ae
+      internalID: 1178409730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_63
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 112
+        width: 258
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a00ad377f7ed5c04587c20028776646c
+      internalID: 652838996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_64
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 66
+        width: 291
+        height: 227
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d1459db1a4e06146a129dbcd48145cf
+      internalID: 455713685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_65
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 32
+        width: 288
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40361613dffbf6141b9de4f213c005a6
+      internalID: 578695685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_67
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 52
+        width: 272
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3869ffa8c158d2345864409014139dfa
+      internalID: -257437197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_7
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 1344
+        width: 344
+        height: 259
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1572f15241b5440468f2a1577cbee277
+      internalID: -1038584048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_12
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 975
+        width: 331
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e36a0f948b06e0e4c877da355a91abc8
+      internalID: 892877404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_14
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 1339
+        width: 522
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd8218de2581fa34c856dde63fd980b7
+      internalID: -1432171356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_5
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1119
+        width: 340
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15c631767f6547941a31bae6ff9eeae8
+      internalID: 554425240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_8
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 1149
+        width: 341
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 884667d8d80ec454cb6a86c4162614e2
+      internalID: -1488885096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 988
+        width: 338
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c05beaa97ff49944aacb2811f6016f8
+      internalID: -1847351178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_20
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 928
+        width: 299
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3db859a330413d748bd265ba6f262e52
+      internalID: -1767742310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 821
+        width: 328
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2851c92cc381b24d97b53a9972f95f3
+      internalID: -361199329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_22
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 745
+        width: 325
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c10d3e2d9ecc8804ebf201239f2cce20
+      internalID: 1429883786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_23
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 760
+        width: 317
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72401c94c29a4874e90169f3fccb1670
+      internalID: -1205000002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_24
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 873
+        width: 325
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6f9447d73ff12142a8dd36baa0f0769
+      internalID: -1862371272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_25
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 784
+        width: 272
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2057db8f74ef77459c6e145e6690303
+      internalID: 264605387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_33
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 562
+        width: 269
+        height: 222
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7484c47c6bb6a7242a820653c0c97241
+      internalID: -1766274717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 364
+        width: 296
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f35999493ebb31e488711b5c96cd4114
+      internalID: -69663279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_43
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 292
+        width: 294
+        height: 293
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a02d6cbd97aa07419c5333bebdd0ea1
+      internalID: -1626882279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_46
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 384
+        width: 271
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff56ce0b4da3b744db8db21a41f5f2f3
+      internalID: 741301146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_81
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1235
+        width: 527
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc72799308ac4f647acad4a850736f2f
+      internalID: -1699592566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_82
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1748
+        width: 382
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3570f434aa1de3148bfe09c673a9fc67
+      internalID: 1229335546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_83
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1386
+        width: 528
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f84fd16c9eb3b3143883fd20784689be
+      internalID: -1097847766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobby_atlas0_1_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1527
+        width: 567
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 846fd07eab7327d4cb1cad5ccac3dbb1
+      internalID: 1564135579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Lobby_atlas0_1_0: 985577520
+      Lobby_atlas0_1_1: 1438514758
+      Lobby_atlas0_1_10: 1960909123
+      Lobby_atlas0_1_11: 332851307
+      Lobby_atlas0_1_12: 892877404
+      Lobby_atlas0_1_13: 2062532978
+      Lobby_atlas0_1_14: -1432171356
+      Lobby_atlas0_1_15: -294018650
+      Lobby_atlas0_1_16: 71791653
+      Lobby_atlas0_1_17: 1796150984
+      Lobby_atlas0_1_18: -809258825
+      Lobby_atlas0_1_19: 2027628579
+      Lobby_atlas0_1_2: 967979998
+      Lobby_atlas0_1_20: 954098199
+      Lobby_atlas0_1_21: 124676396
+      Lobby_atlas0_1_22: -455286902
+      Lobby_atlas0_1_23: -874061160
+      Lobby_atlas0_1_24: -1846561398
+      Lobby_atlas0_1_25: -1381192336
+      Lobby_atlas0_1_26: 943853701
+      Lobby_atlas0_1_27: -127212878
+      Lobby_atlas0_1_28: 665539718
+      Lobby_atlas0_1_29: 1204611905
+      Lobby_atlas0_1_3: -386591857
+      Lobby_atlas0_1_30: 2047584614
+      Lobby_atlas0_1_31: 464148221
+      Lobby_atlas0_1_32: -294469351
+      Lobby_atlas0_1_33: -886744394
+      Lobby_atlas0_1_34: -1498277632
+      Lobby_atlas0_1_35: -1028021221
+      Lobby_atlas0_1_36: -665562613
+      Lobby_atlas0_1_37: -115442308
+      Lobby_atlas0_1_38: 902642486
+      Lobby_atlas0_1_39: -1663855428
+      Lobby_atlas0_1_4: 1564135579
+      Lobby_atlas0_1_40: -1312286247
+      Lobby_atlas0_1_41: -1393994131
+      Lobby_atlas0_1_42: 998353843
+      Lobby_atlas0_1_43: -992884104
+      Lobby_atlas0_1_44: 1048101784
+      Lobby_atlas0_1_45: 76203566
+      Lobby_atlas0_1_46: 1430947365
+      Lobby_atlas0_1_47: -1428432149
+      Lobby_atlas0_1_48: 971795711
+      Lobby_atlas0_1_49: -30077240
+      Lobby_atlas0_1_5: -1111769499
+      Lobby_atlas0_1_50: -1994139475
+      Lobby_atlas0_1_51: -1373776967
+      Lobby_atlas0_1_52: -1419278360
+      Lobby_atlas0_1_53: -1063412031
+      Lobby_atlas0_1_54: 575502483
+      Lobby_atlas0_1_55: 1001032559
+      Lobby_atlas0_1_56: 353880648
+      Lobby_atlas0_1_57: 1116587606
+      Lobby_atlas0_1_58: 459840708
+      Lobby_atlas0_1_59: -1359324893
+      Lobby_atlas0_1_6: 1822161631
+      Lobby_atlas0_1_60: -2115267059
+      Lobby_atlas0_1_61: 151551699
+      Lobby_atlas0_1_62: 1178409730
+      Lobby_atlas0_1_63: 652838996
+      Lobby_atlas0_1_64: 455713685
+      Lobby_atlas0_1_65: 578695685
+      Lobby_atlas0_1_66: -1369577
+      Lobby_atlas0_1_67: -257437197
+      Lobby_atlas0_1_68: -150474508
+      Lobby_atlas0_1_69: 1923205229
+      Lobby_atlas0_1_7: -1038584048
+      Lobby_atlas0_1_70: 81561013
+      Lobby_atlas0_1_71: 675086616
+      Lobby_atlas0_1_72: -2009238228
+      Lobby_atlas0_1_73: -1174084383
+      Lobby_atlas0_1_74: -1461410592
+      Lobby_atlas0_1_75: 1908473116
+      Lobby_atlas0_1_76: 2056523514
+      Lobby_atlas0_1_77: 218487747
+      Lobby_atlas0_1_78: 498623036
+      Lobby_atlas0_1_79: 1686721336
+      Lobby_atlas0_1_8: -2025343462
+      Lobby_atlas0_1_80: -1622118768
+      Lobby_atlas0_1_81: -1699592566
+      Lobby_atlas0_1_82: 1229335546
+      Lobby_atlas0_1_83: -1097847766
+      Lobby_atlas0_1_84: 790370955
+      Lobby_atlas0_1_9: 506444823
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

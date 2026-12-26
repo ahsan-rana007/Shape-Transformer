@@ -1,0 +1,79 @@
+[
+  {
+    "minLevel": 1,
+    "maxLevel": 10,
+    "earlyRate": 70,
+    "metaRate": 20,
+    "laterRate": 0
+  },
+  {
+    "minLevel": 10,
+    "maxLevel": 20,
+    "earlyRate": 70,
+    "metaRate": 30,
+    "laterRate": 10
+  },
+  {
+    "minLevel": 20,
+    "maxLevel": 30,
+    "earlyRate": 75,
+    "metaRate": 32,
+    "laterRate": 10
+  },
+  {
+    "minLevel": 30,
+    "maxLevel": 40,
+    "earlyRate": 75,
+    "metaRate": 34,
+    "laterRate": 10
+  },
+  {
+    "minLevel": 40,
+    "maxLevel": 50,
+    "earlyRate": 85,
+    "metaRate": 36,
+    "laterRate": 20
+  },
+  {
+    "minLevel": 50,
+    "maxLevel": 60,
+    "earlyRate": 90,
+    "metaRate": 38,
+    "laterRate": 25
+  },
+  {
+    "minLevel": 60,
+    "maxLevel": 70,
+    "earlyRate": 90,
+    "metaRate": 40,
+    "laterRate": 25
+  },
+  {
+    "minLevel": 70,
+    "maxLevel": 80,
+    "earlyRate": 90,
+    "metaRate": 42,
+    "laterRate": 30
+  },
+  {
+    "minLevel": 80,
+    "maxLevel": 90,
+    "earlyRate": 90,
+    "metaRate": 44,
+    "laterRate": 30
+  },
+  {
+    "minLevel": 90,
+    "maxLevel": 100,
+    "earlyRate": 90,
+    "metaRate": 46,
+    "laterRate": 35
+  },
+  {
+    "minLevel": 100,
+    "maxLevel": 9999999,
+    "earlyRate": 90,
+    "metaRate": 46,
+    "laterRate": 35
+  }
+]
